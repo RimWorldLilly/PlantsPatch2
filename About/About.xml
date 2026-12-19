@@ -22,6 +22,8 @@
     <!-- <li>Mlie.CaptureThem</li> -->
     <li>brrainz.harmony</li>
   </loadAfter>
-  <description>나무 종류별로 성장기간과 수확량 설정</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.0.0</modVersion>
+  <description>식물과 나무 종류별로 성장기간(growDays)과 수확량(harvestYield)을 모드 설정에서 조절합니다.
+
+나무, 지면 식물 등의 필터로 대상을 나눠 값을 바꾸거나 배율을 일괄 적용할 수 있고, 원래 값으로 초기화할 수도 있습니다.</description>
+  <modVersion IgnoreIfNoMatchingField="True">1.0.10</modVersion>
 </ModMetaData>
