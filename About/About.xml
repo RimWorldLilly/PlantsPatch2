@@ -1,29 +1,53 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
-  <name>Lilly Plants Patch2</name>
+  <name>Lilly Plants Patch 2</name>
   <packageId>Lilly.PlantsPatch2</packageId>
   <author>Lilly</author>
-  <url>https://github.com/lilly1987</url>
-  <supportedVersions>
-    <li>1.6</li>
-  </supportedVersions>
+  <url>https://github.com/RimWorldLilly/PlantsPatch2</url>
+  <supportedVersions><li>1.6</li></supportedVersions>
   <modDependencies>
-    <li>
-      <packageId>brrainz.harmony</packageId>
-      <displayName>Harmony</displayName>
-      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
-      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
-    </li>
-    <!-- <li> -->
-      <!-- <packageId>Mlie.CaptureThem</packageId> -->
-    <!-- </li> -->
+    <li><packageId>brrainz.harmony</packageId><displayName>Harmony</displayName><steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl><downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl></li>
   </modDependencies>
-  <loadAfter>
-    <!-- <li>Mlie.CaptureThem</li> -->
-    <li>brrainz.harmony</li>
-  </loadAfter>
-  <description>식물과 나무 종류별로 성장기간(growDays)과 수확량(harvestYield)을 모드 설정에서 조절합니다.
+  <loadAfter><li>brrainz.harmony</li></loadAfter>
+  <description>나무와 지면 식물을 포함한 모든 등록 식물의 여러 PlantProperties 값을 종류별로 조정하는 모드입니다. 식물 유형과 수정할 속성을 선택하고, 개별 식물에 숫자를 입력하거나 선택된 속성에 일괄 연산을 적용할 수 있습니다.
 
-나무, 지면 식물 등의 필터로 대상을 나눠 값을 바꾸거나 배율을 일괄 적용할 수 있고, 원래 값으로 초기화할 수도 있습니다.</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.0.10</modVersion>
+[대상 필터]
+• All: 모든 식물 Def
+• TreeOnly: 나무
+• GroundOnly: 지면 식물
+• TreeAndGround: 나무이면서 지면 식물로 분류된 대상
+• Neither: 나무나 지면 식물에 해당하지 않는 기타 식물
+
+[수정 가능한 속성]
+각 속성은 드롭다운에서 하나씩 선택해 편집합니다.
+• 성장 및 수확: growDays, harvestWork, harvestYield, harvestMinGrowth, harvestAfterGrowth
+• 토양 및 파종: fertilityMin, fertilitySensitivity, sowWork
+• 빛: growMinGlow, growOptimalGlow
+• 온도: minGrowthTemperature, minOptimalGrowthTemperature, maxGrowthTemperature, maxOptimalGrowthTemperature
+• 간격 및 수명: minSpacingBetweenSamePlant, lifespanDaysPerGrowDays
+• 야생 생성 관련: plantRespawningCommonalityFactor, cavePlantWeight, topWindExposure, wildClusterWeight
+
+[개별·일괄 편집]
+• 선택한 식물의 현재 속성값을 숫자로 직접 변경할 수 있으며, 초기값으로 되돌리는 기능을 제공합니다.
+• 일괄 적용은 현재 선택된 속성과 필터에 포함된 식물에 적용됩니다. 속성값을 x2, x3, x5, x7 배로 늘리거나 /2, /3, /5, /7로 나눌 수 있습니다.
+• 숫자 가산/감산 버튼으로 +1, +5, +10, +50 또는 -1, -5, -10, -50을 적용할 수 있습니다.
+• 선택 속성 초기화와 전체 식물 설정 초기화 기능을 제공합니다.
+
+[추가 동작 및 주의]
+• onPatch가 켜져 있으면 식물의 Resting 판정을 false로 만들고 CompSchedule의 Allowed를 true로 설정하는 Harmony 패치를 적용합니다. 이 동작은 선택된 숫자 편집과 별도로 식물의 휴식·일정 판정에 영향을 줍니다.
+• 편집 값은 모드 설정에 저장되며 식물 Def의 PlantProperties에 적용됩니다.
+• 모든 속성을 임의 값으로 바꾸면 식물 성장·수확·생성 조건이 크게 달라질 수 있습니다. 원래 상태가 필요하면 개별 또는 전체 초기화 기능을 사용하세요.
+• Harmony가 필요합니다.
+
+English
+A plant-property editor for tree and ground-plant ThingDefs. Select a plant filter and one PlantProperties field, then edit values per plant or apply bulk arithmetic to the filtered set.
+
+Filters include **All**, **TreeOnly**, **GroundOnly**, **TreeAndGround**, and **Neither**. Editable fields cover growth duration, fertility requirements and sensitivity, sowing and harvest work, yield and harvest thresholds, light and temperature ranges, spacing, lifespan, respawn commonality, cave and wild-cluster weights, and wind exposure.
+
+For the selected property, bulk controls provide reset, multiplication by x2/x3/x5/x7, division by 2/3/5/7, and addition or subtraction by 1/5/10/50. Individual and full-list reset controls are also available. Values are saved in mod settings and applied to the plant definitions.
+
+When **onPatch** is enabled, Harmony patches force Plant.Resting to false and CompSchedule.Allowed to true. This changes plant rest/schedule checks in addition to the editable Def values. Use the reset controls if you need to restore the original plant values. Harmony is required.
+
+More details &amp; source code: https://github.com/RimWorldLilly/PlantsPatch2#readme</description>
+  <modVersion IgnoreIfNoMatchingField="True">1.0.11</modVersion>
 </ModMetaData>
