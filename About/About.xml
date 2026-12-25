@@ -48,6 +48,16 @@ For the selected property, bulk controls provide reset, multiplication by x2/x3/
 
 When **onPatch** is enabled, Harmony patches force Plant.Resting to false and CompSchedule.Allowed to true. This changes plant rest/schedule checks in addition to the editable Def values. Use the reset controls if you need to restore the original plant values. Harmony is required.
 
+[저작권 및 라이선스]
+저작권자: Copyright (C) 2026 Lilly
+라이선스: GNU General Public License v3.0 only (GPL-3.0-only)
+라이선스 전문: https://github.com/RimWorldLilly/PlantsPatch2/blob/master/LICENSE
+
+[Copyright &amp; License]
+Copyright holder: Copyright (C) 2026 Lilly
+License: GNU General Public License v3.0 only (GPL-3.0-only)
+Full license text: https://github.com/RimWorldLilly/PlantsPatch2/blob/master/LICENSE
+
 More details &amp; source code: https://github.com/RimWorldLilly/PlantsPatch2#readme</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.0.11</modVersion>
+  <modVersion IgnoreIfNoMatchingField="True">1.0.12</modVersion>
 </ModMetaData>

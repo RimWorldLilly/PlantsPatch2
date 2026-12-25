@@ -1,3 +1,7 @@
+v1.0.12
+- [라이선스] 자체 제작 저작물에 GNU GPL v3.0 only (GPL-3.0-only) 적용 및 정식 LICENSE 전문 추가
+- [문서/About] 한국어·영어 저작권 및 라이선스 고지와 LICENSE 전문 링크 추가
+
 v1.0.11
 - [문서] About.xml 설명을 식물 필터, PlantProperties 전체 편집 항목, 배율·가산·초기화 및 식물 일정 패치에 맞춰 한국어/영어로 상세화
 
